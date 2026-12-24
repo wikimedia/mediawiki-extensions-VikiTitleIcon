@@ -1,0 +1,11 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"vikititleicon-desc": "Title Icon توسیع ورت کے ورقیاں توں لوگو ݙکھاوݨ کیتے VIKI پلگ ان",
+	"vikititleicon-error-fetch": "نوڈ کیتے عنوان آئیکن ڈیٹا گھنݨ وچ خرابی: $1۔",
+	"apihelp-getTitleIcons-summary": "صفحے دے سارے عنوان آئیکن دے URL گھنو، جے کُئی ہووے۔",
+	"apihelp-getTitleIcons-param-pageTitle": "اوں صفحے دا عنوان جیندے عنوان آئیکن تساں گھنݨا چاہندے وے"
+}
